@@ -1,7 +1,4 @@
-***Replace default README File***
-
-**User Story**
-
+##Replace default README File
 As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
 
 **Acceptance Criteria**
@@ -11,10 +8,7 @@ See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example.
 
 
 
-***Replace default favicon File***
-
-**User Story**
-
+##Replace default favicon File
 As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
 
 **Acceptance Criteria**
@@ -22,31 +16,22 @@ As a Project Manager, I want to see an updated favicon so that I can easily iden
 
 
 
-***Deploy for the first time***
-
-**User Story**
-
+##Deploy for the first time
 As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently. 
 
-**Acceptance Criteria**
+**Acceptance Criteria
 - [ ] The cloned starter app has been deployed to Heroku.
 
 
 
-***Create About Links on the Home Page***
-
-**User Story**
-
+##Create About Links on the Home Page
 As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
 
 **Acceptance Criteria**
 - [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
 
 
-***Sign Up Functionality***
-
-**User Story**
-
+##Sign Up Functionality
 As a User, I want to create an account so I can use the website. 
 
 **Acceptance Criteria**
@@ -59,10 +44,7 @@ As a User, I want to create an account so I can use the website.
 
 
 
-***Login Functionality***
-
-**User Story**
-
+##Login Functionality
 As a User, I want to login with my previously created account so I can use the website. 
 
 **Acceptance Criteria**
@@ -75,10 +57,7 @@ As a User, I want to login with my previously created account so I can use the w
 
 
 
-***Error handling Complete***
-
-**User Story**
-
+##Error handling Complete
 As a Developer, I want to validate the LogIn/Signup forms being submitted so my users have a good experience when using my application. 
 
 **Acceptance Criteria**
@@ -95,10 +74,7 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 
 
 
-***Logout Functionality Complete***
-
-**User Story**
-
+##Logout Functionality Complete
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission.
  
 **Acceptance Criteria**
@@ -109,10 +85,7 @@ As a Logged In User, I can log out of my account so I can ensure it isn’t used
 
 
 
-***Demo Login Functionality Complete***
-
-**User Story**
-
+##Demo Login Functionality Complete
 As a Project Manager, I can use a Demo Account so that I can use the application without having to use the signup form.  
 
 **Acceptance Criteria**
@@ -122,10 +95,7 @@ As a Project Manager, I can use a Demo Account so that I can use the application
 
 
 
-***Auth Styling Complete***
-
-**User Story**
-
+##Auth Styling Complete
 As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
 **NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
 
