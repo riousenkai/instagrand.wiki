@@ -1,34 +1,3 @@
-## Replace default README File
-As a Project Manager, I want to see a completed Readme file so that I can understand more about your project. 
-
-**Acceptance Criteria**
-- [ ] Readme located at the root of your project has been updated with info from the wiki.  
-See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
-
-
-## Replace default favicon File
-As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
-
-**Acceptance Criteria**
-- [ ] Favicon has been updated from the default icon provided by the project starter. See https://www.favicon-generator.org/ for a simple favicon generator 
-
-
-
-## Deploy for the first time
-As a Developer, I want to deploy my starter app to Heroku so that I can make sure I can deploy changes consistently. 
-
-**Acceptance Criteria
-- [ ] The cloned starter app has been deployed to Heroku.
-
-
-
-## Create About Links on the Home Page
-As a Developer, I want to display links to my GitHub and LinkedIn profiles so that prospective hiring managers can learn more about me after looking at my project. 
-
-**Acceptance Criteria**
-- [ ] Links to your LinkedIn and GitHub profiles should appear on the homepage of your application 
-
-
 ## Sign Up Functionality
 As a User, I want to create an account so I can use the website. 
 
@@ -65,13 +34,6 @@ As a Developer, I want to validate the LogIn/Signup forms being submitted so my 
 - [ ] (Sign Up) A message is displayed to the end user indicating which fields are invalid. 
 
 
-
-
-
-
-
-
-
 ## Logout Functionality Complete
 As a Logged In User, I can log out of my account so I can ensure it isn’t used without my permission.
  
@@ -95,10 +57,15 @@ As a Project Manager, I can use a Demo Account so that I can use the application
 
 ## Auth Styling Complete
 As a User, I would like to see at least basic styling on the signup and login forms so that the application doesn’t appear too similarly to the default application provided. 
-**NOTE**: Specific style choices are up to you. But use common sense given your time, ability and wireframes. 
 
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
 
 
-## 
+
+## View Posts
+As a registered user, I want to be able to view recent posts from the users I follow.
+
+**Acceptance Criteria**
+- [ ] Users are redirected to the home page upon login where they can view recent posts from the people they follow.
+
