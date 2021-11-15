@@ -6,8 +6,6 @@ As a Project Manager, I want to see a completed Readme file so that I can unders
 See https://github.com/adamLovettApps/JamOut/blob/main/README.md for an example. 
 
 
-
-
 ## Replace default favicon File
 As a Project Manager, I want to see an updated favicon so that I can easily identify your application in a list of tabs. 
 
@@ -102,3 +100,5 @@ As a User, I would like to see at least basic styling on the signup and login fo
 **Acceptance Criteria**
 - [ ] Sign up and Login forms have been styled appropriately. 
 
+
+## 
