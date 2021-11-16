@@ -88,3 +88,27 @@ As a registered user, I want to be able to delete a comment I created.
 - [ ] On the post where the comment is located, users can click on a button next to their comment that allows them to delete the post.
 - [ ] After clicking on the confirmation button, the post will be deleted from the post.
 
+## Followers / Following Users
+
+### Follow a User
+As a registered user, I want to be able to follow other users.
+
+**Acceptance Criteria**
+- [ ] On the user's page that users want to follow, users can click on a button to follow another user.
+- [ ] The button will update from "Follow" to "Following."
+
+### Unfollow a User
+As a registered user, I want to be able to unfollow other users.
+
+**Acceptance Criteria**
+- [ ] On the user's page that users want to follow, users can click on a button to unfollow another user.
+- [ ] The button will update from "Following" to "Follow."
+
+## Search
+
+### Search for a User
+As a registered user, I want to be able to search for other users.
+
+**Acceptance Criteria**
+- [ ] On the search bar, users can input the username they want to look up.
+- [ ] A tab under the search bar will appear showing all related results.
