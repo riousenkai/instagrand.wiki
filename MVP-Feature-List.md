@@ -3,7 +3,7 @@
 ### 1. Log in, register an account and demo login
 * Users can sign up, log in, and log out.
 * Users can demo the site.
-* Users cannot access certain features unless they log in.
+* Users cannot access features unless they log in.
 
 ### 2. Hosting on Heroku
 
@@ -23,4 +23,12 @@
 * Registered users can view a user's followers and followed users.
 
 ### 6. Search
-* Users can search for a user profile.
+* Registered users can search for a user profile.
+
+### 7. Messages
+* Registered users can message their followers and users that they follow.
+* Registered users can message other users live.
+
+### 8. Notifications
+* Registered users are notified if another user likes their post, comments on their post and follows them.
+* Registered users can clear their notifications by click on 'Clear All.'
